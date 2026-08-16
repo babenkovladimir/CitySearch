@@ -79,3 +79,8 @@ dependencies {
     def maps_version = '18.0.2'
     implementation "com.google.android.gms:play-services-maps:$maps_version"
 }
+
+secrets {
+    // Used when gitignored local.properties is absent (Cloud Agents, CI).
+    defaultPropertiesFileName = 'secrets.defaults.properties'
+}
